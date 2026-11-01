@@ -10523,5 +10523,83 @@
   "1625 andover street, tewksbury, ma 01876": {
     "lat": 42.6427574,
     "lon": -71.234997
+  },
+  "423 belleview avenue, unit 1, crested butte, co 81224": null,
+  "179 west bridge street, unit 1 & 2, hotchkiss, co 81419": null,
+  "19530 ivan st sw bldg b, rochester, wa 98579": null,
+  "10406 sunrise blvd e ste 101, puyallup, wa 98374": null,
+  "59 vandenburgh ave, troy, ny 12180": {
+    "lat": 42.6999934,
+    "lon": -73.6895469
+  },
+  "52 w 27th st, new york, ny 10001": {
+    "lat": 40.7450889,
+    "lon": -73.9906687
+  },
+  "5901 church ave, brooklyn, ny 11203": {
+    "lat": 40.652582,
+    "lon": -73.921649
+  },
+  "2195 broadway, new york, ny 10024": {
+    "lat": 40.7830177,
+    "lon": -73.9808737
+  },
+  "51 richmond hill rd # c, staten island, ny 10314": null,
+  "248-06 northern blvd, little neck, ny 11362": {
+    "lat": 40.7665808,
+    "lon": -73.7397118
+  },
+  "440 niagara falls blvd, tonawanda, ny 14223": {
+    "lat": 42.9660463,
+    "lon": -78.8239145
+  },
+  "2245 south rd, poughkeepsie, ny 12601": {
+    "lat": 41.6429521,
+    "lon": -73.9216477
+  },
+  "900 broadhollow road, farmingdale, ny 11735": {
+    "lat": 40.7258219,
+    "lon": -73.4249027
+  },
+  "331 east 9th st., new york, ny 10003": {
+    "lat": 40.7287465,
+    "lon": -73.9857563
+  },
+  "172-02 hillside ave, jamaica, ny 11432": null,
+  "365b north ave, new rochelle, ny 10801": {
+    "lat": 40.9160045,
+    "lon": -73.785036
+  },
+  "230 w main st, batavia, ny 14020": {
+    "lat": 43.0014965,
+    "lon": -78.1944611
+  },
+  "7101 packard rd, niagara, ny 14304": {
+    "lat": 43.1092169,
+    "lon": -78.9835167
+  },
+  "9848 queens blvd, rego park, ny 11374": {
+    "lat": 40.7278294,
+    "lon": -73.8562578
+  },
+  "2257 emmons ave, brooklyn, ny 11235": {
+    "lat": 40.5837616,
+    "lon": -73.9446409
+  },
+  "435 5th ave, new york, ny 10016": {
+    "lat": 40.7512275,
+    "lon": -73.9821244
+  },
+  "11907 jamaica ave, richmond hill, ny 11418": {
+    "lat": 40.7003807,
+    "lon": -73.8290124
+  },
+  "1450 plymouth avenue, fall river, ma 02721": {
+    "lat": 41.6837448,
+    "lon": -71.1633285
+  },
+  "4r general edwards highway, sharon, ma 02067": {
+    "lat": 42.1281478,
+    "lon": -71.2235262
   }
 }
