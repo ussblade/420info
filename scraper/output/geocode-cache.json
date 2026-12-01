@@ -10601,5 +10601,40 @@
   "4r general edwards highway, sharon, ma 02067": {
     "lat": 42.1281478,
     "lon": -71.2235262
+  },
+  "1000 west fillmore street, suite 105, colorado springs, co 80907": null,
+  "291 east flatiron crossing drive, unit b, broomfield, co 80021": null,
+  "2280 south quebec street, unit g, denver, co 80231": null,
+  "7795 east belleview avenue ste 2, englewood, co 80111": null,
+  "7207 212th st sw, edmonds, wa 98026": {
+    "lat": 47.8071696,
+    "lon": -122.3304926
+  },
+  "14300 se petrovitsky rd ste d, renton, wa 98058": null,
+  "314 livingston st, brooklyn, ny 11217": {
+    "lat": 40.6880236,
+    "lon": -73.9822089
+  },
+  "1582 pitkin ave, brooklyn, ny 11212": {
+    "lat": 40.6688822,
+    "lon": -73.9149056
+  },
+  "1584 york ave, new york, ny 10028": {
+    "lat": 40.7741237,
+    "lon": -73.9480062
+  },
+  "5817 rome taberg rd ste 1, rome, ny 13440": null,
+  "48 35 41 street, sunnyside, ny 11104": null,
+  "3770 broadway, new york, ny 10032": {
+    "lat": 40.8337634,
+    "lon": -73.944971
+  },
+  "48 w fulton st, gloversville, ny 12078": {
+    "lat": 43.0506811,
+    "lon": -74.3476885
+  },
+  "220-228 main street, greenfield, ma 01013": {
+    "lat": 42.5872578,
+    "lon": -72.6081184
   }
 }
